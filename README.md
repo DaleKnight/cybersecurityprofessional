@@ -1,4 +1,4 @@
-# Cybersecurity Architect Portfolio
+# Cybersecurity & AI Portfolio
 
 I believe the strongest security solutions are practical, scalable, and aligned to how organizations actually operate.
 
